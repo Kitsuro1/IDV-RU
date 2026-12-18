@@ -1,0 +1,10 @@
+fiJxJda6V2XjZtzBG0JlLbQ93k63s/lw5o6uYGTEUvMBnOtD2GuBsSIHr4OxxY0U8C3B/QloP/sd0cszmWHwtSYDVH2ATQjP+8qqRgSl2pXW7PieEDxAQPsiLhwSgFoIqdjdMPdPpnfxJDA8yqx0Uu0WPUnUnNfpNog7bkIs8f00cOdXpdoJyiLnvVk6IgBMGb+vxE+9bCGumw5dM1iGaW8oe/Py+uskLehoYve0Zrnvxe3um7IC+yfoWks/jUUJRlaiQ3l3pVeag0EwDQks4KEay+hNRwIcZLNb8hdWljK45o3Ut+X7EU3DjyYcZoliMnwmGYzoDo+FXgiM8af/SoUAzOu40lWh9fdaqYXXd96Qw7+TSP8sVpYDq4rdUU7BzaYRzuGwuhLrk7cu/CX0YN95rhGj5fbp4/1UPqv3hnPSd0BD65pfZdB6XLeFgzsR6RQDwO3HWsa2vqj1S/GiGZPyVmAWQn5xfKAkotqvyNIZTgBfKbLguWyhFHZL0Dtz
+IDV-RU/1
+preview
+1.0.0
+268532
+6E4DA501F89B80B20B6AE03752BE7308215274A2CDA84EF06EE0AB83E15917FF
+• Проверка обновлений при запуске и по кнопке.
+• Установка и откат с сохранением настроек.
+• В Full больше не нужно скачивать движок заново.
+• Перевод в режиме наблюдения и в фотомире.

@@ -1,10 +1,9 @@
-jKIxLXFW1GCQEigEcU48PjND0sVtaYT59k325I6T62ZyrrqEUEnyVA5N7SW+u6YbAyZOY3ZgR6UKyqwSCt+uN/MwKKGA7JMnleHzJHVcnGgu7NK4uxT0j8JyVH1SQmHv9J3M3nQf8bzxUBDogD4CiIV4HemDg9fh7OYb5jHG0cbKU6SarPcZHRqpVQnudLZ6Fp7E76peUk8U3M1Z27ODECZcFETgWYINc4cr46/0ug+TZWr2OP/cIx9mHaIW7EXLRfQq3dIoJfEmeatEyoZpkxi8o7CKFMBSRKu4m2Oa3K4scldsaGFWSzH4BVv+deX3LuCgGk+r0+iX+VumRSWw6dYst2XhPGp0LgdAoD2eQB4901xEmMBFB6Rk/iOlPOsOmD1t17SGBqSe67EbXiBG4j23cS5KYLmr2h2V2IzCLpJSbTzZN2DGXU/5wW35YHKZ9XiCZO4kx1HHzE4dPqJLdDGKojhhLDQh6vXDI9DuUL+jiknjCZGq5ZlaXL8gJFI1
+BeHBt/Y2e2OwwCuMvYDrFw+7o5aGS/2WT/Kj3ZnZuPQ/Y2VsHmINZTnBzoJOCBMym94976gRh1PPmNCKkLcT2ZYs7qneG3IgN1hfPOOgSZ4g5UneV7nc0u7tqntlg0t4qTEGjV+rW8F8YCKahcgOHAnsMpH3ZFAUZlIgJ9nPOYA9YbxtJlKd5jARfebiQu97RJ+beDuyOpV8fUsuMBkvAzeBquu2G48J/KCw/a0LM7sQ/QbnZUuuzORDZFKZEtq1AEuTcSLHA5JEEjwAKlvpvkxZENZD0dptlu0lKXIgNRwIGhjgLsBdsISFtUs6x7MoRUDfcmfR4/0aMkTY0Y/h9ZUwA71H+2Y8clqxDE5BD2WF5Twhs03StPB0ZK/7scAhCJS7eHBVFte5exeQSOdX24kl3f4SHhreD+XnjmHQ6F/lk8Ym6/tUES+mpSPLjAJKE61V+bMsdzslVqwE6+4rWcUwYj9g+/q0FvwbfJTyASRWE+rAyIVsOuuvQRQi/nWh
 IDV-RU/1
 stable
-1.0.0
-268532
-6E4DA501F89B80B20B6AE03752BE7308215274A2CDA84EF06EE0AB83E15917FF
-• Проверка обновлений при запуске и по кнопке.
-• Установка и откат с сохранением настроек.
-• В Full больше не нужно скачивать движок заново.
-• Перевод в режиме наблюдения и в фотомире.
+1.0.1
+271967
+26164E12623BF496D649112A21CDDC1AF90EB48C0E257F6AC8961E71600B6873
+Автор IDV-RU — Кицуроッ. Нажмите на имя вверху окна, чтобы проверить программу и 13 таблиц по подписанному списку.
+
+Новый установщик на GitHub ставит Lite или Full и дополняет Lite до Full. Обычное обновление сохраняет вашу версию движка.

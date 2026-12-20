@@ -1,9 +1,19 @@
-BeHBt/Y2e2OwwCuMvYDrFw+7o5aGS/2WT/Kj3ZnZuPQ/Y2VsHmINZTnBzoJOCBMym94976gRh1PPmNCKkLcT2ZYs7qneG3IgN1hfPOOgSZ4g5UneV7nc0u7tqntlg0t4qTEGjV+rW8F8YCKahcgOHAnsMpH3ZFAUZlIgJ9nPOYA9YbxtJlKd5jARfebiQu97RJ+beDuyOpV8fUsuMBkvAzeBquu2G48J/KCw/a0LM7sQ/QbnZUuuzORDZFKZEtq1AEuTcSLHA5JEEjwAKlvpvkxZENZD0dptlu0lKXIgNRwIGhjgLsBdsISFtUs6x7MoRUDfcmfR4/0aMkTY0Y/h9ZUwA71H+2Y8clqxDE5BD2WF5Twhs03StPB0ZK/7scAhCJS7eHBVFte5exeQSOdX24kl3f4SHhreD+XnjmHQ6F/lk8Ym6/tUES+mpSPLjAJKE61V+bMsdzslVqwE6+4rWcUwYj9g+/q0FvwbfJTyASRWE+rAyIVsOuuvQRQi/nWh
+EMcjcHCCcZyixEHXVDQtuXv0UUfthPx7s+MRogH/rLL35XKWpGfMq9Y0VnPVq8A1+y+clg/50q3htEJJxvKBOEbpBuiRkir0V3GCwyDgrTSqZA/97RPit2ut5sj7/6ejwqxdTGO/rWzSGNpjPP16nQGloB/LQ7yr1Leep7cbcQjnbWSVrSgU0WKbbZIecIsXDBEOwXX5X4DHCi4HkAIFKKZZkYmQCzZHXXb2KlHrluZ1qVdIuqKJFP6CufcYFc0nwFkCAEnZnNFhZHRbWO5/WqeWFPjvi+Nx7bcfa3zlljEK5OYOiCHTrtNuQcpFaQ3iytOf6Eb5duQijMFDVovvvJkBDe9EWDtJY9wE/vZg+q8+F0OcRRbi4qEUQFRvEgNeb4u26FuvueoDK8yuUq5F+2ATiQAW+QwpAYc47agUtQV/RLIk7qyekXc8zBBI6/jKSv4/ZrAxvxu7cD123ubz75wFRg7Bb1tFR+g2sd96+8zJsIdivAVolkaAhbdWyP5I
 IDV-RU/1
 stable
-1.0.1
-271967
-26164E12623BF496D649112A21CDDC1AF90EB48C0E257F6AC8961E71600B6873
-Автор IDV-RU — Кицуроッ. Нажмите на имя вверху окна, чтобы проверить программу и 13 таблиц по подписанному списку.
+1.0.5
+373265
+8F1FAFF4EC8A0E8209B1DF57BB5783D3BDF46C5FD3693FF3442CDEED6DE341EF
+Таланты, поиск матча и экран победы
 
-Новый установщик на GitHub ставит Lite или Full и дополняет Lite до Full. Обычное обновление сохраняет вашу версию движка.
+Переведены разворот талантов и описания 39 талантов выживших. Добавлены подсказки для неизученных талантов, требования к открытию и предупреждение о лимите. Название своей сборки, уровни и очки остаются видны.
+
+В меню переведены выбор режима и стороны, поиск матча и предложение сменить сторону. В строке поиска теперь указан распознанный режим. При выборе персонажа учитывается сдвиг книги в предматче.
+
+В матчах добавлены сообщения о действиях Пирита и других охотников, ориентирах на карте, лечении и совместной расшифровке. Улучшено распознавание персонажей, подсказок загрузки и режима наблюдения.
+
+Для «Победы» добавлены рукописные буквы, перевод условия и кнопки «Играть снова». Исправлено сохранение страниц талантов и выбора режима в списке автосборщика.
+
+Переводчик повторно использует фон неизменившихся подписей. Если описание таланта изменилось, проверка помогает избежать показа старого перевода.
+
+Обновление подходит для Lite и Full. Заново скачивать движок не нужно.

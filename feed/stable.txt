@@ -1,19 +1,13 @@
-EMcjcHCCcZyixEHXVDQtuXv0UUfthPx7s+MRogH/rLL35XKWpGfMq9Y0VnPVq8A1+y+clg/50q3htEJJxvKBOEbpBuiRkir0V3GCwyDgrTSqZA/97RPit2ut5sj7/6ejwqxdTGO/rWzSGNpjPP16nQGloB/LQ7yr1Leep7cbcQjnbWSVrSgU0WKbbZIecIsXDBEOwXX5X4DHCi4HkAIFKKZZkYmQCzZHXXb2KlHrluZ1qVdIuqKJFP6CufcYFc0nwFkCAEnZnNFhZHRbWO5/WqeWFPjvi+Nx7bcfa3zlljEK5OYOiCHTrtNuQcpFaQ3iytOf6Eb5duQijMFDVovvvJkBDe9EWDtJY9wE/vZg+q8+F0OcRRbi4qEUQFRvEgNeb4u26FuvueoDK8yuUq5F+2ATiQAW+QwpAYc47agUtQV/RLIk7qyekXc8zBBI6/jKSv4/ZrAxvxu7cD123ubz75wFRg7Bb1tFR+g2sd96+8zJsIdivAVolkaAhbdWyP5I
+MA11sW/uK/5CVb8FmDATbhjkoPefZaQTO3UD4dMbSC+F+tTiDi6VXUZEt/A1mM/cAkFWlugbKVEVN/MPoBpCuSTa75t0pIo+mtc61BrZO1X8kI0lj0eiahxUoauBrQjyXeplctV1hT0MsUFRFlHinHZB48obFIJc8U7ynStYzOUVcnw7en7xTFuYC/B2Jzs9mTiAXdeheiqD/m2LDKSE8fK1VqXsLXBSUpjswM5tog1xwr9RtzlOYI7/HNLFXWBleBFtno9qKhCetEhEdLwCx5rSdTUIGxAGWBXwzpzU/0AW+RNSKtMhDeKQEZUHKGflKEk2ofykyyVV+GCho2aNCkJZPFIdielD8XaRY+1iJ146zygdpnGypoX5IWAyc5JqMTk+hLz8Gy35/7P2QFqgrrbcLf/0wYa/bcpoQGr+DOBVtXhRNBbeUgXzsmyHBeKztJh7O+HXcRtiiRWupA9BALp0gX+Bhz4+kGpBVzmHTWfRH2NvNwVH6D5059wCD3P2
 IDV-RU/1
 stable
-1.0.5
-373265
-8F1FAFF4EC8A0E8209B1DF57BB5783D3BDF46C5FD3693FF3442CDEED6DE341EF
-Таланты, поиск матча и экран победы
+1.0.8
+427009
+50D924D32AD76C24099C28B29E435EFECE6F252F7A209CABB4D19C4B8CC3AE5D
+При первом запуске на главной панели включён только готовый перевод. Теперь IDV-RU запоминает галочки. Если оставить автосбор или режим трансляции включённым, он включится снова при следующем запуске.
 
-Переведены разворот талантов и описания 39 талантов выживших. Добавлены подсказки для неизученных талантов, требования к открытию и предупреждение о лимите. Название своей сборки, уровни и очки остаются видны.
+Галочки переключаются по квадрату. Наведите курсор на знак вопроса, чтобы прочитать подсказку.
 
-В меню переведены выбор режима и стороны, поиск матча и предложение сменить сторону. В строке поиска теперь указан распознанный режим. При выборе персонажа учитывается сдвиг книги в предматче.
+Для демонстрации игры с переводом включите «Режим трансляции» и выберите в Discord или OBS окно «IDV-RU — Трансляция». Звук игры подключается отдельно.
 
-В матчах добавлены сообщения о действиях Пирита и других охотников, ориентирах на карте, лечении и совместной расшифровке. Улучшено распознавание персонажей, подсказок загрузки и режима наблюдения.
-
-Для «Победы» добавлены рукописные буквы, перевод условия и кнопки «Играть снова». Исправлено сохранение страниц талантов и выбора режима в списке автосборщика.
-
-Переводчик повторно использует фон неизменившихся подписей. Если описание таланта изменилось, проверка помогает избежать показа старого перевода.
-
-Обновление подходит для Lite и Full. Заново скачивать движок не нужно.
+В Full улучшены распознавание субтитров на движущемся фоне и перевод заданий с числами. Уточнены поиск матча, роли персонажей, быстрые сообщения и экран результатов.
